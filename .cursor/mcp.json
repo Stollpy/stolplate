@@ -1,0 +1,9 @@
+{
+    // "mcpServers": {
+    //     "stolplate": {
+    //         "command": "php",
+    //         "args": ["artisan", "mcp:start", "stolplate"],
+    //         "cwd": "."
+    //     }
+    // }
+}
